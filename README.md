@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi,I'm Prathamesh👋 
 
-<!--
-**prathamesh07-arch/prathamesh07-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a beginner developer learning **Python** and building small projects to improve every day. 🐍
 
-Here are some ideas to get you started:
+## 🌱 What I'm up to
+- 🔭 Currently learning: **Python**
+- 🛠️ Working on: **Number Guessing Game**
+- 🎯 Goal: Build one new project every month
+- 📚 Next: Learn Git, GitHub and web basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tech I'm learning
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 📌 Projects
+- 🎮 **Number Guessing Game**: guess the number the computer picks (in progress)
+- 🧮 **Calculator**: basic maths in Python (coming soon)
+- 🔐 **Password Generator**: creates random strong passwords (coming soon)
+- ✅ **To-Do List**: add and delete daily tasks (coming soon)
+
+## 🚀 My learning journey
+- [x] Created my GitHub profile
+- [ ] Finish my first Python project
+- [ ] Upload all my code to GitHub
+- [ ] Learn something new every week
+
+## 📫 Contact me
+- Email: prathameshp07p@gmail.com
+
+## 💡 Fun fact
+I believe small steps every day lead to big results. 💪
+
+⭐ Thanks for visiting my profile!
+

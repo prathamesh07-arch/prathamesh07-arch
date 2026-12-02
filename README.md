@@ -4,7 +4,7 @@ I'm a beginner developer learning **Python** and building small projects to impr
 
 ## 🌱 What I'm up to
 - 🔭 Currently learning: **Python**
-- 🛠️ Working on: **Calculator**
+- 🛠️ Working on:**Password Generator**
 - 🎯 Goal: Build one new project every month
 - 📚 Next: Learn Git, GitHub and web basics
 
@@ -23,7 +23,7 @@ I'm a beginner developer learning **Python** and building small projects to impr
 - [x] Created my GitHub profile
 - [x] Finish my first Python project
 - [x] Upload my first project to GitHub
-- [ ] Finish my Calculator project
+- [x] Finish my Calculator project
 - [ ] Learn something new every week
 
 ## 📫 Contact me

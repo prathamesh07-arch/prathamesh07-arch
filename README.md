@@ -19,6 +19,9 @@ I'm a beginner developer learning **HTML**, **JavaScript** and **Python**, and b
 ## ⭐ Featured project
 ### 🦯 [Voice Helper for the Blind](https://github.com/prathamesh07-arch/voice-helper-for-the-blind)
 I built this to help visually impaired people use a computer with just their voice.
+
+👉 **[Try it live](https://prathamesh07-arch.github.io/voice-helper-for-the-blind/)** (best in Chrome or Edge)
+
 - 🗣️ Speaks the time and date out loud
 - 🎤 Understands voice commands
 - 🔊 Reads any typed text aloud
@@ -39,6 +42,7 @@ I built this to help visually impaired people use a computer with just their voi
 - [x] Upload my first project to GitHub
 - [x] Finish my Calculator project
 - [x] Build Voice Helper for the Blind (HTML, CSS, JavaScript)
+- [x] Publish Voice Helper as a live website
 - [x] Finish my Password Generator project
 - [ ] Finish my To-Do List project
 - [ ] Add more features to Voice Helper
